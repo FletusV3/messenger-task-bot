@@ -1,0 +1,9 @@
+services:
+  messenger-bot:
+    build: .
+    container_name: messenger-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./state:/app/state
